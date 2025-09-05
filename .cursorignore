@@ -1,0 +1,13 @@
+# Secrets
+*.pkey
+*.key
+.env
+.env.*
+
+# Keep source visible, optionally exclude build artifacts
+dist/
+build/
+.cache/
+.DS_Store
+.vscode/
+.idea/

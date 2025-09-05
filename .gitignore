@@ -1,0 +1,22 @@
+# Secrets / keys
+*.pkey
+*.key
+.env
+.env.*
+
+# Flow
+imports
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/
+
+# Dependencies / builds (if present)
+node_modules/
+dist/
+build/
+.cache/
+
+# Project docs to exclude
+LLMPROMPT.md
